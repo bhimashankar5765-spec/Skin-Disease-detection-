@@ -1,0 +1,9 @@
+flask
+keras
+jax
+numpy
+pillow
+scipy
+Werkzeug
+kaggle
+matplotlib
