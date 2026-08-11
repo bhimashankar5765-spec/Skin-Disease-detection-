@@ -2,19 +2,16 @@
 
 ## 📌 Project Overview
 
-**Skin Disease Detection** is an AI/Deep Learning-based application designed to detect and classify different types of skin diseases from uploaded skin images.
+**Skin Disease Detection** is an  Machine Learning-based application designed to detect and classify different types of skin diseases from uploaded skin images.
 
 The system uses **Computer Vision and Deep Learning** techniques to analyze an input image and predict the most likely skin disease. The project can help provide an initial indication of a possible skin condition and can be used as an educational/research tool.
 
-> ⚠️ **Disclaimer:** This project is intended for educational and research purposes only. It is not a replacement for professional medical diagnosis or consultation with a qualified dermatologist.
-
----
-
+ 
 ## 🎯 Objectives
 
 * Detect skin diseases from skin images.
 * Classify images into predefined disease categories.
-* Use Deep Learning for image classification.
+* Use Machine Learning for image classification.
 * Provide prediction results through a simple user interface.
 * Reduce the time required for preliminary image analysis.
 * Demonstrate the practical use of Artificial Intelligence in healthcare.
@@ -33,74 +30,7 @@ The system uses **Computer Vision and Deep Learning** techniques to analyze an i
 * 📁 Organized dataset and model structure.
 * 📈 Model evaluation using accuracy and other metrics.
 
----
-
-# 🛠️ Technologies Used
-
-### Programming Language
-
-* **Python**
-
-### Machine Learning / Deep Learning
-
-* TensorFlow
-* Keras
-* NumPy
-* Scikit-learn
-
-### Image Processing
-
-* OpenCV
-* Pillow (PIL)
-
-### Data Visualization
-
-* Matplotlib
-* Seaborn
-
-### Web Application
-
-Depending on your implementation:
-
-* Streamlit **or**
-* Flask
-
-### Development Tools
-
-* Jupyter Notebook
-* VS Code
-* Git
-* GitHub
-
----
-
-# 🧠 Model Used
-
-The project uses a **Convolutional Neural Network (CNN)** for image classification.
-
-A CNN is suitable for this project because it can automatically learn important visual features such as:
-
-* Edges
-* Shapes
-* Textures
-* Patterns
-* Color variations
-* Lesion characteristics
-
-### Possible Model Architectures
-
-You can use one of the following:
-
-* Custom CNN
-* MobileNetV2
-* ResNet50
-* EfficientNet
-* VGG16
-* DenseNet
-
-If your project uses a specific architecture, replace this section with the exact model name.
-
----
+ 
 
 # 📂 Project Structure
 
@@ -132,12 +62,8 @@ Skin-Disease-Detection/
 │
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-└── LICENSE
-```
-
----
-
+ 
+ 
 # 📊 Dataset
 
 The model requires a dataset containing labeled skin images.
