@@ -185,6 +185,10 @@ The model can be evaluated using:
 6. The application displays the prediction confidence.
 7. Users should consult a qualified medical professional for actual diagnosis.
 
+   <img width="1522" height="971" alt="Screenshot 2026-04-24 085527" src="https://github.com/user-attachments/assets/61c528ea-674f-4032-804a-b4bf7eb65eaf" />
+  <img width="1188" height="961" alt="Screenshot 2026-04-24 091042" src="https://github.com/user-attachments/assets/cef3038a-03a0-4362-b878-fa254e374910" />
+
+
  # 📦 Requirements
 
 Example `requirements.txt`:
@@ -201,17 +205,6 @@ opencv-python
 pillow
 streamlit
 ```
-
-# 🔐 Privacy & Security
-
-The project should follow good practices when handling medical images:
-
-* Do not upload private patient information.
-* Avoid storing personal medical data unnecessarily.
-* Remove personally identifiable information from datasets.
-* Keep datasets and credentials out of GitHub.
-* Use `.gitignore` for sensitive/local files.
-
  
  
 # 📊 Results
